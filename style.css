@@ -1,0 +1,344 @@
+
+*{
+  padding: 0;
+  margin: 0;
+}
+body{
+  
+  background:  radial-gradient(ellipse 120% 80% at 70% 20%, rgba(255, 20, 147, 0.15),          transparent 50%),
+          radial-gradient(ellipse 100% 60% at 30% 10%, rgba(0, 255, 255, 0.12), transparent 60%),
+          radial-gradient(ellipse 90% 70% at 50% 0%, rgba(138, 43, 226, 0.18), transparent 65%),
+          radial-gradient(ellipse 110% 50% at 80% 30%, rgba(255, 215, 0, 0.08), transparent 40%),rgba(0,0,0,1);
+  min-height: 100vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;  
+  background-attachment: fixed;  
+   
+}
+.gogglefonts{
+  font-family: "Michroma", sans-serif ;
+}
+.michroma-regular {
+  font-family: "Michroma", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+#toggle{
+  
+  background-color: transparent;
+}
+
+  .hero{
+    margin-top: 90px;
+    
+  }
+ .download-btn{
+  text-decoration: none;
+  padding: 8px 5px 8px 5px;
+  border: 1px solid #cdccda;
+ }
+  .download{
+    background-color: rgb(63, 63, 146);
+  }
+ 
+   .about-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    flex-wrap: wrap;
+    gap: 3rem;
+    margin-top: 2.5rem;
+  }
+  .about-items{
+    flex: 0 1 30%;
+    height: 24rem;
+    border: 1px solid #fa565671;
+    box-shadow: 0 0 1rem #d6757531;
+  }
+  .avatar{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .about-text{
+    font-size: clamp(14px, 2vw, 20px);
+  }
+  .skill-container{
+     display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    flex-wrap: wrap;
+    gap: 3rem;
+    margin-top: 2.5rem;
+  }
+  .skill-items{
+     flex: 0 1 30%;
+    height: 14rem;
+    border: 1px solid #fa565671;
+    box-shadow: 0 0 1rem #d6757531;
+  }
+  .services-container{
+     display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    flex-wrap: wrap;
+    gap: 3rem;
+    margin-top: 2.5rem;
+  }
+  .service-items{
+    flex: 0 1 30%;
+    height: 21rem;
+    border: 1px solid #fa565671;
+    box-shadow: 0 0 1rem #d6757531;
+    
+  }
+   
+   .service-items ul li{
+    line-height: 30px; 
+    color: rgb(217, 217, 230);
+   }
+   .portfolio-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    flex-wrap: wrap;
+    gap: 3rem;
+    margin-top: 2.5rem;
+    margin-bottom: 4rem;
+   }
+   .portfolio-items{
+     flex: 0 1 30%;
+    height: 21rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+   }
+   .portfolio-left{
+    max-width: 28%;
+   }
+   .portf-img{
+     max-width: 28%;
+     height: 18rem ;
+   }
+   .cta-link{
+    margin-top: 1.5rem;
+   }
+   .portf-title{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   }
+   .portf-text{
+    font-size: 0.8rem;
+   }
+   .complement{
+    margin-left: 20rem;
+    margin-top: 1.5rem;
+    font-style: italic;
+    font-family: fantasy;
+   }
+   .project{
+    margin-top: -1rem;
+   }
+   footer{
+    width: 100vw;
+    background: linear-gradient(135deg, #6abbfd4d 0%, rgba(65, 60, 197, 0.3) 30%, rgba(255, 123, 197, 0.3) 100% );
+    border-top-left-radius: 5rem;
+    border-top-right-radius: 5rem;
+    height: 38rem;
+    box-sizing: border-box;
+   }
+   .footer-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    box-sizing: border-box;
+   }
+   .accordion-button::after{
+    filter: invert(1) grayscale(100%) brightness(200%);
+   }
+   .contact-heading{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-top: 2rem;
+   }
+   .summit-btn{
+    width: 7rem;
+   }
+   input{
+    display: block;
+    width: 25rem;
+    height: 2.5rem;
+    border-radius: 0.3rem;
+    border: none;
+    color: #cdccda;
+   }
+   textarea{
+    width: 25rem;
+    height: 7rem;
+    border-radius: 0.3rem;
+    border: none;
+   }
+   textarea::placeholder{
+     color: #cdccda;
+   }
+   input::placeholder{
+    color: #cdccda;
+   }
+   .contact, .FAQ{
+    max-width: 40%;
+    background:linear-gradient(135deg, rgba(106, 187, 253, 1) 0%, rgba(65, 60, 197, 1) 30%, rgba(255, 123, 197, 1) 100% ); 
+   }
+   .contact{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    
+   }
+   .footer-line{
+    width: 100%;
+    height: 1px;
+   }
+   .quick-links{
+    list-style-type: none;
+   }
+   .quick-links-item{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 1rem;
+    flex: 0 1 30%;
+   }
+   .quick-links-container{
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4rem;
+   }
+   .socials{
+    width: 2rem;
+
+
+   }
+   .socials-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex: 0 1 30%;
+    margin-right: 4rem;
+    margin-top: 1rem;
+   }
+   .socials-link{
+    background: linear-gradient(135deg, rgba(106, 187, 253, 1) 0%, rgba(65, 60, 197, 1) 30%, rgba(255, 123, 197, 1) 100% );
+    text-decoration: none;
+   }
+   .copyright{
+    margin-top: 1.5rem;
+   }
+   
+@media (max-width: 768px) {
+
+  #username{
+    font-size: 1rem;
+
+  }
+  .name{
+    font-size: 5px;
+  }
+  .hero{
+    margin-top: 40px;
+  }
+  .intro{
+    font-size: 15px;
+  }
+  .about-container{
+    flex-direction: column;
+
+  }
+  .about-items{
+    flex: 1 1;
+    max-width: 85%;
+  }
+  .skill-container{
+    flex-direction: column;
+  }
+  .skill-items{
+    max-width: 85%;
+  }
+  .services-container{
+    flex-direction: column;
+}
+.service-items{
+  max-width: 85%;
+}
+
+  ul{
+      font-size: 15px;
+  }
+
+   .service-list1 ul li{
+    line-height: 23px;
+    font-size: 15px;
+   }
+  .service-list2 ul li{
+    line-height: 23px;
+    font-size: 15px;
+  }
+  .portfolio-items{
+    flex-direction: column;
+  }
+  .complement{
+    margin-left: 3rem;
+    margin-bottom: 1rem;
+  }
+  
+  .cta-link{
+    margin-top: 1rem;
+  }
+  .portf-img, .portfolio-left{
+    max-width: 85%;
+  }
+  footer{
+    height: 86rem;
+  }
+  .footer-container{
+   flex-direction: column ;
+  }
+  .contact, .FAQ{
+    max-width: 85%;
+
+  }
+  input, textarea{
+    width: 15rem;
+  }
+  .quick-links-item{
+    flex-direction: column;
+    gap: 0.3rem ;
+  }
+  .socials-container{
+    flex-direction: column;
+    gap: 0.6rem;
+    align-items: flex-start;
+  }
+  .footer-line{
+    margin-top: 1rem;
+  }
+  .copyright{
+    font-size: 0.8rem;
+  }
+}
